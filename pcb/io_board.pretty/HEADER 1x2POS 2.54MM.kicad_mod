@@ -1,0 +1,196 @@
+(footprint "HEADER 1x2POS 2.54MM"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr ".100\" (2.54mm) Center Header - 4 Pin")
+	(property "Reference" "J3"
+		(at -0.35 5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "4cfaf533-80a6-47ac-912f-fc37b074d7c9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15875)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "1x2"
+		(at -5.08 5.08 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a44384d2-27d1-44fe-8267-410876f46b45")
+		(effects
+			(font
+				(size 0.92456 0.92456)
+				(thickness 0.09144)
+			)
+			(justify right top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e86c1bd6-538e-4b8e-a8bd-85e9b4b71d05")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a9ad1a93-55a7-45bb-ac67-05f9669d553e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MPN" "1725656"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c610b40e-2b5b-4225-8483-b7b09e8859ac")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "OEPSDescription" "CONNECTOR: HEADER 1x2POS 2.54MM"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "62e089a4-8171-4155-94bc-54e13730d28c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "OEPSPN" "OEPS070???"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3e166258-bf43-4581-b82a-9cfb55c72c2b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "OEPS Description" "CONNECTOR: HEADER 1x2POS 2.54MM"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8691caed-f18c-4146-ab72-4c8b8a252721")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "Connector*:*_1x??_*")
+	(sheetname "/")
+	(sheetfile "io_board.kicad_sch")
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.35 -3.175)
+		(end 5.33 -3.175)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8bb18c80-f80c-4958-b167-b2009de44c02")
+	)
+	(fp_line
+		(start -0.35 3.1625)
+		(end -0.35 -3.1625)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8a15b9ef-88c0-4332-9eed-e8353683b771")
+	)
+	(fp_line
+		(start 5.3 2.4)
+		(end -0.35 2.4)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f3535dff-2446-4efb-ad15-41d39751fe41")
+	)
+	(fp_line
+		(start 5.3 3.175)
+		(end -0.35 3.175)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5d127dca-1e3a-420d-93c8-9c707928d64c")
+	)
+	(fp_line
+		(start 5.33 -3.175)
+		(end 5.33 3.175)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e79b6000-463a-423f-ae4a-f6ea34c24261")
+	)
+	(pad "1" thru_hole oval
+		(at 1.27 0 90)
+		(size 2.5 1.508)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "9496c5e9-5779-4dae-9040-a24a22eb14ab")
+	)
+	(pad "2" thru_hole oval
+		(at 3.81 0 90)
+		(size 2.5 1.508)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "1f418482-af4f-46db-baf2-32c3fa4c5332")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/io_board.pretty/pxc_1725656_10_04_MPT-0-5-2-2-54_3D.stp"
+		(offset
+			(xyz -0.3 -3.048 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
